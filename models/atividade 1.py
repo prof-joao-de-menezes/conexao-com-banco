@@ -30,6 +30,12 @@ while True:
             conexao.commit()
         case 2:
             pass
+        case  3:
+            cursor.execute("SELECT * FROM alunos")  # executar um comado no servidor MySQL
+            dados = cursor.fetchall()  # puxar esses dados e armazenar na variável
+
+            for alunos in dados:
+                print(alunos)
         case 5:
             cursor.execute("""
             -- CONSULTA DE DADOS DE MAIS DE UMA TABELA
